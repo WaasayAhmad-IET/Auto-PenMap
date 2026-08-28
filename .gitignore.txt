@@ -1,0 +1,4 @@
+output/*.html
+output/*.json
+__pycache__/
+*.pyc
